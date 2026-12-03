@@ -1,18 +1,6 @@
 {
-  "count": 17,
+  "count": 5,
   "games": [
-    {
-      "asset_id": "4d530805-alan-wake",
-      "title_id": "4D530805",
-      "title": "Alan Wake",
-      "expected_filename": "Alan Wake.7z"
-    },
-    {
-      "asset_id": "58411233-alan-wake-s-american-nightmare",
-      "title_id": "58411233",
-      "title": "Alan Wake's American Nightmare",
-      "expected_filename": "Alan Wake's American Nightmare.7z"
-    },
     {
       "asset_id": "555308ae-assassin-s-creed-iii",
       "title_id": "555308AE",
@@ -20,22 +8,10 @@
       "expected_filename": "Assassin's Creed III.7z"
     },
     {
-      "asset_id": "555308c2-assassin-s-creed-iv-black-flag",
-      "title_id": "555308C2",
-      "title": "Assassin's Creed IV: Black Flag",
-      "expected_filename": "Assassin's Creed IV - Black Flag.7z"
-    },
-    {
-      "asset_id": "4d5307ed-banjo-kazooie-nuts-bolts",
-      "title_id": "4D5307ED",
-      "title": "Banjo-Kazooie: Nuts & Bolts",
-      "expected_filename": "Banjo-Kazooie - Nuts & Bolts.7z"
-    },
-    {
-      "asset_id": "42560816-disney-epic-mickey-2-the-power-of-two",
-      "title_id": "42560816",
-      "title": "Disney Epic Mickey 2: The Power of Two",
-      "expected_filename": "Disney Epic Mickey 2 - The Power of Two.7z"
+      "asset_id": "425307f1-doom-3-bfg-edition",
+      "title_id": "425307F1",
+      "title": "Doom 3 BFG Edition",
+      "expected_filename": "Doom 3 BFG Edition.7z"
     },
     {
       "asset_id": "425307e0-fallout-new-vegas-ultimate-edition",
@@ -50,58 +26,10 @@
       "expected_filename": "Fallout 3 - Game of the Year Edition.7z"
     },
     {
-      "asset_id": "5553088c-far-cry-3",
-      "title_id": "5553088C",
-      "title": "Far Cry 3",
-      "expected_filename": "Far Cry 3.7z"
-    },
-    {
-      "asset_id": "555308ca-far-cry-4",
-      "title_id": "555308CA",
-      "title": "Far Cry 4",
-      "expected_filename": "Far Cry 4.7z"
-    },
-    {
-      "asset_id": "4d5309c9-forza-horizon",
-      "title_id": "4D5309C9",
-      "title": "Forza Horizon",
-      "expected_filename": "Forza Horizon.7z"
-    },
-    {
-      "asset_id": "4d530910-forza-motorsport-4",
-      "title_id": "4D530910",
-      "title": "Forza Motorsport 4: Game of the Year Edition",
-      "expected_filename": "Forza Motorsport 4.7z"
-    },
-    {
-      "asset_id": "545407f2-grand-theft-auto-liberty-city",
-      "title_id": "545407F2",
-      "title": "Grand Theft Auto: Episodes from Liberty City",
-      "expected_filename": "Grand Theft Auto - Liberty City.7z"
-    },
-    {
-      "asset_id": "545407f2-grand-theft-auto-iv",
-      "title_id": "545407F2",
-      "title": "Grand Theft Auto IV",
-      "expected_filename": "Grand Theft Auto IV.7z"
-    },
-    {
-      "asset_id": "4c4107df-lego-indiana-jones",
-      "title_id": "4C4107DF",
-      "title": "LEGO Indiana Jones: The Original Adventures",
-      "expected_filename": "LEGO Indiana Jones.7z"
-    },
-    {
-      "asset_id": "454107d9-need-for-speed-most-wanted",
-      "title_id": "454107D9",
-      "title": "Need for Speed: Most Wanted",
-      "expected_filename": "Need for Speed - Most Wanted.7z"
-    },
-    {
-      "asset_id": "4b4e0823-silent-hill-downpour",
-      "title_id": "4B4E0823",
-      "title": "Silent Hill: Downpour",
-      "expected_filename": "Silent Hill - Downpour.7z"
+      "asset_id": "4d5307d5-gears-of-war",
+      "title_id": "4D5307D5",
+      "title": "Gears of War",
+      "expected_filename": "Gears of War.7z"
     }
   ]
 }
